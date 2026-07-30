@@ -1,0 +1,76 @@
+TAJ BITES BUSINESS ANALYSIS
+
+DATASET
+-------
+Records: 381
+Period: 2022-12-02 to 2023-12-31
+
+OVERALL PERFORMANCE
+-------------------
+Total Sales: Rs. 4,772,545.00
+Total Gross Profit: Rs. 1,170,605.79
+Total Fixed Cost: Rs. 567,967.18
+Total Net Profit: Rs. 602,639.14
+Gross Profit Margin: 24.53%
+Net Profit Margin: 12.63%
+
+PROFITABILITY
+-------------
+Profitable Days: 300
+Loss-Making Days: 81
+Profitable-Day Rate: 78.74%
+
+BEST PERFORMANCE
+----------------
+Best Sales Month:
+August 2023
+Sales: Rs. 507,125.00
+
+Best Net Profit Month:
+August 2023
+Net Profit: Rs. 99,336.16
+
+Best Sales Day:
+2023-08-04
+Sales: Rs. 25,700.00
+Net Profit: Rs. 9,170.74
+
+Best Net Profit Day:
+2023-08-04
+Net Profit: Rs. 9,170.74
+
+BEST PRODUCT CATEGORY
+---------------------
+Largest Sales Category:
+Main Food
+Sales: Rs. 2,475,655.00
+
+Largest Reliable Profit Category:
+Main Food
+Profit: Rs. 405,340.82
+
+BEST DAYS OF THE WEEK
+---------------------
+Highest Average Sales:
+Friday
+Average Sales: Rs. 13,529.55
+
+Highest Average Net Profit:
+Friday
+Average Net Profit: Rs. 1,973.88
+
+DATA QUALITY NOTE
+-----------------
+Additional Food profit is excluded from category-profit comparisons.
+
+The source data contains 32 Additional Food records where
+reported profit is greater than reported sales. This creates an
+unrealistic category profit margin of 1,433.84%.
+
+Additional Food sales remain included in total sales analysis.
+
+Fries contains one record on 2023-12-27 where reported profit
+(Rs. 750) is greater than reported sales (Rs. 600).
+
+The cleaned daily dataset remains unchanged so that the original
+extracted values are preserved.
